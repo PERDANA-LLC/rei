@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How Real Estate ACTUALLY Makes Money — Executive Brief</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans (Display/Headings) & Inter (Editorial Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#050b18',
+              900: '#081226',
+              800: '#0f2547',
+              700: '#163461',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Deep Dark Blue Editorial Background & Ambient Radial Glows */
+    body {
+      background-color: #050b18;
+      background-image: 
+        radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.12) 0%, transparent 42%),
+        radial-gradient(circle at 85% 30%, rgba(245, 158, 11, 0.07) 0%, transparent 40%),
+        radial-gradient(circle at 50% 80%, rgba(15, 37, 71, 0.65) 0%, transparent 60%),
+        linear-gradient(180deg, #050b18 0%, #091730 50%, #0f2547 100%);
+      background-attachment: fixed;
+      color: #cbd5e1;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Glassmorphic Card Aesthetic */
+    .glass-card {
+      background: rgba(15, 29, 58, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(56, 189, 248, 0.18);
+      box-shadow: 0 20px 45px -15px rgba(2, 6, 23, 0.65), inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(56, 189, 248, 0.38);
+      box-shadow: 0 24px 50px -12px rgba(2, 6, 23, 0.8), 0 0 24px -4px rgba(56, 189, 248, 0.12);
+    }
+
+    /* Frosted Sticky Header */
+    .glass-header {
+      background: rgba(5, 11, 24, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.15);
+    }
+
+    /* Reading Mode Typography Scaling */
+    .reading-standard .article-body {
+      font-size: 1.0625rem; /* 17px */
+      line-height: 1.78;
+    }
+
+    .reading-large .article-body {
+      font-size: 1.225rem; /* ~19.6px */
+      line-height: 1.85;
+    }
+
+    /* Custom Range Sliders for Simulator */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: rgba(30, 58, 102, 0.7);
+      height: 6px;
+      border-radius: 999px;
+      outline: none;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #38bdf8;
+      border: 2px solid #050b18;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.6);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+      background: #7dd3fc;
+    }
+
+    /* Smooth Card Fade-in Animation */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-card {
+      animation: fadeSlideUp 0.45s ease forwards;
+    }
+  </style>
+</head>
+<body class="reading-standard antialiased selection:bg-sky-400/30 selection:text-sky-100">
+
+  <!-- Sticky Top Navigation & Reading Progress Bar -->
+  <header class="glass-header sticky top-0 z-50 transition-all">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand / Title -->
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-400/25 to-amber-400/20 border border-sky-400/35 flex items-center justify-center text-sky-300 group-hover:border-sky-300 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-display font-bold text-slate-100 text-sm sm:text-base tracking-tight block leading-none">
+            Real Estate <span class="text-sky-400">Economics</span>
+          </span>
+          <span class="text-[11px] text-slate-400 tracking-wider uppercase font-medium hidden sm:inline-block">
+            Executive Brief
+          </span>
+        </div>
+      </a>
+
+      <!-- Quick-Jump Section Links -->
+      <nav aria-label="Quick Jump Navigation" class="hidden md:flex items-center gap-1 bg-slate-900/60 border border-sky-400/15 rounded-full px-2 py-1">
+        <a href="#sec-01" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium text-slate-300 hover:text-white hover:bg-sky-400/15 transition">Wealth Engines</a>
+        <a href="#sec-02" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium text-slate-300 hover:text-white hover:bg-sky-400/15 transition">Income &amp; Tax</a>
+        <a href="#sec-04" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium text-slate-300 hover:text-white hover:bg-sky-400/15 transition">Leverage &amp; Risks</a>
+        <a href="#simulator" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium text-amber-300 hover:text-amber-200 hover:bg-amber-400/15 transition">Simulator</a>
+        <a href="#sec-09" class="nav-link px-3 py-1.5 rounded-full text-xs font-medium text-slate-300 hover:text-white hover:bg-sky-400/15 transition">Strategy</a>
+      </nav>
+
+      <!-- Source Video Action -->
+      <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/30 text-sky-300 text-xs sm:text-sm font-medium transition">
+        <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+        <span>Source Video</span>
+      </a>
+    </div>
+
+    <!-- Sleek Horizontal Reading Progress Bar -->
+    <div class="w-full h-[3px] bg-slate-900/90 overflow-hidden">
+      <div id="readingProgressBar" class="h-full w-0 bg-gradient-to-r from-sky-400 via-cyan-300 to-amber-400 transition-[width] duration-75 ease-out"></div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main id="top" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14 pb-20">
+
+    <!-- Hero Section -->
+    <section class="relative mb-12 sm:mb-16">
+      <div class="glass-card rounded-3xl p-6 sm:p-10 md:p-12 relative overflow-hidden">
+        <!-- Subtle decorative corner glow -->
+        <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-sky-400/15 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-amber-400/10 blur-3xl"></div>
+
+        <div class="relative z-10">
+          <!-- Category Badge -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-400/10 border border-sky-400/25 text-sky-300 text-xs font-semibold tracking-wider uppercase mb-6">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+            Business / Finance &bull; Executive Brief
+          </div>
+
+          <!-- Hero Headline -->
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] text-slate-100 tracking-tight leading-[1.15] mb-6">
+            How Real Estate <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-200 to-amber-300">ACTUALLY</span> Makes Money
+          </h1>
+
+          <!-- Executive Overview Subtitle -->
+          <p class="text-slate-300 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mb-8">
+            Real estate generates wealth through <strong class="text-slate-100 font-semibold">multiple simultaneous mechanisms</strong> rather than relying solely on property appreciation. Understanding how cash flow, equity paydown, tax depreciation, leverage, and hidden operational costs interact separates enduring wealth builders from over-leveraged casualties.
+          </p>
+
+          <!-- Hero Metadata & CTA Row -->
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-sky-400/15">
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white font-semibold text-sm shadow-lg shadow-sky-500/25 transition transform hover:-translate-y-0.5">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+                <span>Watch Original Analysis</span>
+              </a>
+
+              <a href="#sec-01"
+                 class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900/70 hover:bg-slate-800/90 border border-sky-400/25 text-slate-200 font-medium text-sm transition">
+                <span>Read Full Breakdown</span>
+                <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Key Document Stats Pills -->
+            <div class="flex items-center gap-3 text-xs text-slate-400">
+              <span class="px-3 py-1.5 rounded-lg bg-slate-900/70 border border-slate-700/70">
+                <strong class="text-sky-300">9</strong> Core Pillars
+              </span>
+              <span class="px-3 py-1.5 rounded-lg bg-slate-900/70 border border-slate-700/70">
+                <strong class="text-amber-300">09:31</strong> Timestamped
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Filter, Search & Readability Controls Bar -->
+    <section aria-label="Content Filter and Typography Controls" class="mb-8">
+      <div class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter Insights by Category">
+          <button type="button" data-filter="all"
+                  class="filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-sky-500 text-slate-950 shadow-sm">
+            All Insights (9)
+          </button>
+          <button type="button" data-filter="income"
+                  class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition bg-slate-900/70 text-slate-300 hover:text-white border border-sky-400/15">
+            Wealth Engines &amp; Income
+          </button>
+          <button type="button" data-filter="risks"
+                  class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition bg-slate-900/70 text-slate-300 hover:text-white border border-sky-400/15">
+            Risks &amp; Hidden Costs
+          </button>
+          <button type="button" data-filter="strategy"
+                  class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition bg-slate-900/70 text-slate-300 hover:text-white border border-sky-400/15">
+            Market &amp; Strategy
+          </button>
+        </div>
+
+        <!-- Search & Typography Toggle -->
+        <div class="flex flex-wrap sm:flex-nowrap items-center gap-3">
+          <!-- Instant Keyword Search -->
+          <div class="relative flex-1 sm:w-56">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+            </svg>
+            <input id="searchInput" type="search" placeholder="Search concepts..."
+                   aria-label="Search real estate concepts"
+                   class="w-full pl-9 pr-3 py-2 rounded-xl bg-slate-950/70 border border-sky-400/20 text-sm text-slate-100 placeholder-slate-400 focus:outline-none focus:border-sky-400 transition" />
+          </div>
+
+          <!-- Font Size Toggle (Standard / Large Reading Mode) -->
+          <div class="inline-flex items-center rounded-xl bg-slate-950/70 border border-sky-400/20 p-1" role="group" aria-label="Typography Reading Size">
+            <button type="button" id="fontStandardBtn"
+                    class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-400/20 text-sky-300 border border-sky-400/30 transition">
+              Aa Standard
+            </button>
+            <button type="button" id="fontLargeBtn"
+                    class="px-3 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-slate-200 transition">
+              Aa+ Large
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Search / Filter Status Banner -->
+      <div id="filterStatus" class="hidden mt-3 px-4 py-2 rounded-xl bg-sky-400/10 border border-sky-400/20 text-xs text-sky-300 flex items-center justify-between">
+        <span id="filterStatusText">Showing filtered insights</span>
+        <button type="button" id="resetFiltersBtn" class="font-semibold underline hover:text-white">Reset View</button>
+      </div>
+    </section>
+
+    <!-- Editorial Sections Container (All 9 Sections from the Document) -->
+    <div id="sectionsContainer" class="space-y-6 sm:space-y-8">
+
+      <!-- SECTION 01: Real Estate Wealth Engines -->
+      <article id="sec-01" data-category="income" class="insight-card glass-card rounded-3xl p-6 sm:p-8 md:p-10 animate-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-lg bg-sky-400/15 border border-sky-400/30 text-sky-300 font-display font-bold text-xs tracking-wider">
+              01
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Wealth Engines &amp; Income</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=0s" target="_blank" rel="noopener noreferrer"
+             title="Jump to 00:00:00 in video"
+             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+            <span>&#9654; 00:00:00</span>
+          </a>
+        </div>
+
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-100 tracking-tight mb-5">
+          Real Estate Wealth Engines
+        </h2>
+
+        <div class="article-body space-y-4 text-slate-300">
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>
+            <p>
+              Real estate generates wealth through <strong class="text-slate-100 font-semibold">multiple simultaneous mechanisms</strong> rather than relying solely on property appreciation.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=33s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:00:33
+              </a>
+            </p>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-amber-400 shrink-0"></span>
+            <p>
+              Investors can build significant wealth with <strong class="text-slate-100 font-semibold">ordinary buildings</strong>, while others may face financial ruin depending on how they manage these mechanisms.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=45s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:00:45
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 02: Core Property Income Sources -->
+      <article id="sec-02" data-category="income" class="insight-card glass-card rounded-3xl p-6 sm:p-8 md:p-10 animate-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-lg bg-sky-400/15 border border-sky-400/30 text-sky-300 font-display font-bold text-xs tracking-wider">
+              02
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Wealth Engines &amp; Income</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=50s" target="_blank" rel="noopener noreferrer"
+             title="Jump to 00:00:50 in video"
+             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+            <span>&#9654; 00:00:50</span>
+          </a>
+        </div>
+
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-100 tracking-tight mb-6">
+          Core Property Income Sources
+        </h2>
+
+        <!-- 3-Column Sub-Cards for Cash Flow, Appreciation, Equity Paydown -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 article-body">
+          <!-- Cash Flow -->
+          <div class="rounded-2xl bg-slate-950/55 border border-sky-400/15 p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">01 &bull; Cash Flow</span>
+                <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=81s" target="_blank" rel="noopener noreferrer"
+                   class="px-2 py-0.5 rounded bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+                  00:01:21
+                </a>
+              </div>
+              <p class="text-slate-300">
+                <strong class="text-slate-100">Cash flow</strong> is the net income remaining from rent after accounting for operating expenses like taxes, insurance, maintenance, and vacancies.
+              </p>
+            </div>
+          </div>
+
+          <!-- Appreciation -->
+          <div class="rounded-2xl bg-slate-950/55 border border-sky-400/15 p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-400">02 &bull; Appreciation</span>
+                <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=100s" target="_blank" rel="noopener noreferrer"
+                   class="px-2 py-0.5 rounded bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+                  00:01:40
+                </a>
+              </div>
+              <p class="text-slate-300">
+                Property value may increase due to neighborhood improvements or renovations, though <strong class="text-slate-100">appreciation is not guaranteed</strong> and values can decline.
+              </p>
+            </div>
+          </div>
+
+          <!-- Equity Paydown -->
+          <div class="rounded-2xl bg-slate-950/55 border border-sky-400/15 p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-sky-400">03 &bull; Equity Paydown</span>
+                <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=121s" target="_blank" rel="noopener noreferrer"
+                   class="px-2 py-0.5 rounded bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+                  00:02:01
+                </a>
+              </div>
+              <p class="text-slate-300">
+                Mortgage payments made by the owner, often supported by rental income, gradually reduce the loan balance and increase <strong class="text-slate-100">equity</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 03: Depreciation and Taxes -->
+      <article id="sec-03" data-category="income" class="insight-card glass-card rounded-3xl p-6 sm:p-8 md:p-10 animate-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-lg bg-sky-400/15 border border-sky-400/30 text-sky-300 font-display font-bold text-xs tracking-wider">
+              03
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Wealth Engines &amp; Income</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=131s" target="_blank" rel="noopener noreferrer"
+             title="Jump to 00:02:11 in video"
+             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+            <span>&#9654; 00:02:11</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="flex-1">
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-100 tracking-tight mb-5">
+              Depreciation and Taxes
+            </h2>
+
+            <div class="article-body space-y-4 text-slate-300">
+              <div class="flex items-start gap-3.5">
+                <span class="mt-2 w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>
+                <p>
+                  In the United States, residential rental buildings can generally be depreciated over <strong class="text-amber-300 font-semibold">27.5 years</strong>, allowing owners to deduct the building's cost from taxable rental income.
+                  <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=138s" target="_blank" rel="noopener noreferrer"
+                     class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                    00:02:18
+                  </a>
+                </p>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <span class="mt-2 w-2 h-2 rounded-full bg-amber-400 shrink-0"></span>
+                <p>
+                  While depreciation is a powerful financial tool, it is subject to <strong class="text-slate-100 font-semibold">specific tax rules, conditions, and limitations</strong>.
+                  <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=149s" target="_blank" rel="noopener noreferrer"
+                     class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                    00:02:29
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Highlight Metric Callout -->
+          <div class="md:w-56 shrink-0 rounded-2xl bg-gradient-to-br from-amber-500/15 to-sky-500/10 border border-amber-400/30 p-5 text-center">
+            <div class="text-xs uppercase tracking-wider text-amber-300 font-semibold mb-1">U.S. Tax Schedule</div>
+            <div class="font-display font-extrabold text-4xl text-amber-400 my-1">27.5</div>
+            <div class="text-xs text-slate-300 font-medium">Years Residential Depreciation</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 04: The Role of Leverage -->
+      <article id="sec-04" data-category="risks" class="insight-card glass-card rounded-3xl p-6 sm:p-8 md:p-10 animate-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-lg bg-amber-400/15 border border-amber-400/30 text-amber-300 font-display font-bold text-xs tracking-wider">
+              04
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Risks &amp; Hidden Costs</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=160s" target="_blank" rel="noopener noreferrer"
+             title="Jump to 00:02:40 in video"
+             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+            <span>&#9654; 00:02:40</span>
+          </a>
+        </div>
+
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-100 tracking-tight mb-5">
+          The Role of Leverage
+        </h2>
+
+        <div class="article-body space-y-4 text-slate-300">
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>
+            <p>
+              <strong class="text-slate-100 font-semibold">Leverage</strong> involves using borrowed money to control an asset, which <strong class="text-amber-300 font-semibold">magnifies both potential gains and potential losses</strong>.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=160s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:02:40
+              </a>
+            </p>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-amber-400 shrink-0"></span>
+            <p>
+              A small percentage increase in real estate value can result in a significantly higher return on the investor's original cash investment, <strong class="text-rose-300 font-semibold">but a price drop can eliminate the investor's equity entirely</strong>.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=210s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:03:30
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- INTERACTIVE EDUCATIONAL WIDGET: Leverage & Cash Flow Mini-Simulator -->
+      <section id="simulator" aria-label="Interactive Leverage and Cash Flow Simulator" class="glass-card rounded-3xl p-6 sm:p-8 md:p-10 border-amber-400/30 relative overflow-hidden">
+        <div class="pointer-events-none absolute -top-24 right-10 w-64 h-64 rounded-full bg-amber-400/10 blur-3xl"></div>
+        
+        <div class="relative z-10">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/35 text-amber-300 text-xs font-bold uppercase tracking-wider">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+              </svg>
+              Interactive Concept Lab
+            </span>
+            <button type="button" id="resetSimBtn" class="text-xs text-sky-300 hover:text-white underline font-medium">
+              Reset Defaults
+            </button>
+          </div>
+
+          <h3 class="font-display font-bold text-xl sm:text-2xl text-slate-100 mb-2">
+            Leverage, Cash Flow &amp; Depreciation Simulator
+          </h3>
+          <p class="text-sm text-slate-400 mb-6">
+            Adjust down payment leverage, market price change, and annual net operating cash flow to see how borrowed capital magnifies equity returns—and how a downturn can wipe out equity.
+          </p>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <!-- Controls Column -->
+            <div class="lg:col-span-7 space-y-5 bg-slate-950/60 border border-sky-400/15 rounded-2xl p-5">
+              
+              <!-- Property Price -->
+              <div>
+                <div class="flex justify-between text-xs sm:text-sm mb-1.5">
+                  <label for="simPrice" class="text-slate-300 font-medium">Purchase Price (80% Building Value)</label>
+                  <span id="simPriceVal" class="font-mono font-bold text-slate-100">$400,000</span>
+                </div>
+                <input id="simPrice" type="range" min="150000" max="1000000" step="25000" value="400000" class="w-full" />
+              </div>
+
+              <!-- Down Payment % (Leverage) -->
+              <div>
+                <div class="flex justify-between text-xs sm:text-sm mb-1.5">
+                  <label for="simDown" class="text-slate-300 font-medium">Down Payment (Cash Equity In)</label>
+                  <span id="simDownVal" class="font-mono font-bold text-sky-300">20% ($80,000)</span>
+                </div>
+                <input id="simDown" type="range" min="5" max="100" step="5" value="20" class="w-full" />
+              </div>
+
+              <!-- Property Value Change % -->
+              <div>
+                <div class="flex justify-between text-xs sm:text-sm mb-1.5">
+                  <label for="simAppreciation" class="text-slate-300 font-medium">1-Year Property Value Change</label>
+                  <span id="simAppreciationVal" class="font-mono font-bold text-amber-300">+5% (+$20,000)</span>
+                </div>
+                <input id="simAppreciation" type="range" min="-25" max="25" step="1" value="5" class="w-full" />
+              </div>
+
+              <!-- Annual Net Operating Cash Flow -->
+              <div>
+                <div class="flex justify-between text-xs sm:text-sm mb-1.5">
+                  <label for="simCashflow" class="text-slate-300 font-medium">Annual Net Cash Flow (After Expenses &amp; Debt)</label>
+                  <span id="simCashflowVal" class="font-mono font-bold text-emerald-400">+$3,600 / yr</span>
+                </div>
+                <input id="simCashflow" type="range" min="-12000" max="24000" step="600" value="3600" class="w-full" />
+              </div>
+            </div>
+
+            <!-- Live Output Metrics Column -->
+            <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3.5">
+              <!-- Leveraged Return on Cash -->
+              <div class="rounded-2xl bg-slate-950/75 border border-sky-400/20 p-4">
+                <div class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Leveraged Equity Return (Yr 1)</div>
+                <div class="flex items-baseline justify-between mt-1">
+                  <span id="outRoi" class="font-display font-extrabold text-2xl sm:text-3xl text-emerald-400">+29.5%</span>
+                  <span id="outLeverageRatio" class="text-xs font-mono text-sky-300 bg-sky-400/10 px-2 py-0.5 rounded">5.0x Leverage</span>
+                </div>
+                <p id="outNote" class="text-xs text-slate-400 mt-1.5">
+                  A +5% property gain produces a +25% appreciation return on your 20% down payment, plus cash flow.
+                </p>
+              </div>
+
+              <!-- Ending Equity & Annual Depreciation Shield -->
+              <div class="grid grid-cols-2 gap-3.5">
+                <div class="rounded-2xl bg-slate-950/75 border border-sky-400/20 p-4">
+                  <div class="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">Ending Equity</div>
+                  <div id="outEquity" class="font-display font-bold text-lg sm:text-xl text-slate-100 mt-1">$100,000</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">Before selling costs</div>
+                </div>
+
+                <div class="rounded-2xl bg-slate-950/75 border border-amber-400/25 p-4">
+                  <div class="text-[11px] text-amber-300 uppercase tracking-wider font-semibold">27.5-Yr Deduction</div>
+                  <div id="outDepreciation" class="font-display font-bold text-lg sm:text-xl text-amber-400 mt-1">$11,636/yr</div>
+                  <div class="text-[11px] text-slate-400 mt-0.5">Est. paper write-off</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 05: Hidden Investment Costs -->
+      <article id="sec-05" data-category="risks" class="insight-card glass-card rounded-3xl p-6 sm:p-8 md:p-10 animate-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-lg bg-amber-400/15 border border-amber-400/30 text-amber-300 font-display font-bold text-xs tracking-wider">
+              05
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Risks &amp; Hidden Costs</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=238s" target="_blank" rel="noopener noreferrer"
+             title="Jump to 00:03:58 in video"
+             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+            <span>&#9654; 00:03:58</span>
+          </a>
+        </div>
+
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-100 tracking-tight mb-6">
+          Hidden Investment Costs
+        </h2>
+
+        <div class="article-body space-y-4 text-slate-300">
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-amber-400 shrink-0"></span>
+            <p>
+              <strong class="text-slate-100 font-semibold">Front-Loaded Interest:</strong> Mortgage interest often consumes a large portion of payments in the early years, meaning the loan balance may decrease more slowly than expected.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=258s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:04:18
+              </a>
+            </p>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-amber-400 shrink-0"></span>
+            <p>
+              <strong class="text-slate-100 font-semibold">Transaction Costs:</strong> Legal fees, taxes, and agent commissions can significantly reduce the profit realized from a property sale.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=271s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:04:31
+              </a>
+            </p>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-rose-400 shrink-0"></span>
+            <p>
+              <strong class="text-slate-100 font-semibold">Operational Surprises:</strong> Unexpected maintenance issues and periods of vacancy can turn a seemingly profitable property into a financial burden.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=293s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:04:53
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 06: The Risks of House Flipping -->
+      <article id="sec-06" data-category="risks" class="insight-card glass-card rounded-3xl p-6 sm:p-8 md:p-10 animate-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-lg bg-amber-400/15 border border-amber-400/30 text-amber-300 font-display font-bold text-xs tracking-wider">
+              06
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Risks &amp; Hidden Costs</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=314s" target="_blank" rel="noopener noreferrer"
+             title="Jump to 00:05:14 in video"
+             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+            <span>&#9654; 00:05:14</span>
+          </a>
+        </div>
+
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-100 tracking-tight mb-5">
+          The Risks of House Flipping
+        </h2>
+
+        <div class="article-body space-y-4 text-slate-300">
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-rose-400 shrink-0"></span>
+            <p>
+              Flipping houses involves significant risks, as <strong class="text-slate-100 font-semibold">renovation costs, interest on loans, and carrying costs</strong> like taxes and utilities can quickly erode potential profits.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=341s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:05:41
+              </a>
+            </p>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>
+            <p>
+              Success in flipping requires <strong class="text-slate-100 font-semibold">accurate cost estimation, timely project completion, and favorable market conditions</strong>, as falling prices can force a sale at a loss.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=363s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:06:03
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 07: Global Market Lessons -->
+      <article id="sec-07" data-category="strategy" class="insight-card glass-card rounded-3xl p-6 sm:p-8 md:p-10 animate-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-lg bg-cyan-400/15 border border-cyan-400/30 text-cyan-300 font-display font-bold text-xs tracking-wider">
+              07
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Market &amp; Strategy</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=381s" target="_blank" rel="noopener noreferrer"
+             title="Jump to 00:06:21 in video"
+             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+            <span>&#9654; 00:06:21</span>
+          </a>
+        </div>
+
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-100 tracking-tight mb-5">
+          Global Market Lessons
+        </h2>
+
+        <div class="article-body space-y-4 text-slate-300">
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-cyan-400 shrink-0"></span>
+            <p>
+              Historical market bubbles in <strong class="text-amber-300 font-semibold">Japan and China</strong> demonstrate that real estate prices do not always rise and that over-reliance on debt can lead to widespread economic damage.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=416s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:06:56
+              </a>
+            </p>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-rose-400 shrink-0"></span>
+            <p>
+              When demand collapses, investors may be left with <strong class="text-slate-100 font-semibold">debts exceeding the value of their assets</strong> or unfinished projects that cannot be completed.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=435s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:07:15
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 08: Demand Drives Value -->
+      <article id="sec-08" data-category="strategy" class="insight-card glass-card rounded-3xl p-6 sm:p-8 md:p-10 animate-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-lg bg-cyan-400/15 border border-cyan-400/30 text-cyan-300 font-display font-bold text-xs tracking-wider">
+              08
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Market &amp; Strategy</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=453s" target="_blank" rel="noopener noreferrer"
+             title="Jump to 00:07:33 in video"
+             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+            <span>&#9654; 00:07:33</span>
+          </a>
+        </div>
+
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-100 tracking-tight mb-5">
+          Demand Drives Value
+        </h2>
+
+        <div class="article-body space-y-4 text-slate-300">
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>
+            <p>
+              Real estate derives value from the <strong class="text-slate-100 font-semibold">utility</strong> it provides—such as housing, workspace, or storage—rather than just the physical materials.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=467s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:07:47
+              </a>
+            </p>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+            <p>
+              Long-term studies indicate that <strong class="text-slate-100 font-semibold">rental income is a critical component of total investment returns</strong>, though historical averages do not guarantee future individual performance.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=507s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:08:27
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 09: Strategic Investing -->
+      <article id="sec-09" data-category="strategy" class="insight-card glass-card rounded-3xl p-6 sm:p-8 md:p-10 border-sky-400/35 animate-card">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-lg bg-gradient-to-r from-sky-400/25 to-amber-400/25 border border-sky-400/40 text-sky-200 font-display font-bold text-xs tracking-wider">
+              09
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-amber-300">Core Takeaway &bull; Market &amp; Strategy</span>
+          </div>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=524s" target="_blank" rel="noopener noreferrer"
+             title="Jump to 00:08:44 in video"
+             class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950/70 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-mono transition">
+            <span>&#9654; 00:08:44</span>
+          </a>
+        </div>
+
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-100 tracking-tight mb-5">
+          Strategic Investing
+        </h2>
+
+        <div class="article-body space-y-5 text-slate-300">
+          <div class="flex items-start gap-3.5">
+            <span class="mt-2 w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>
+            <p>
+              Successful real estate investing requires <strong class="text-slate-100 font-semibold">treating the property as a business</strong> by carefully analyzing numbers and managing risks rather than relying on hope.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=553s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-sky-400/10 hover:bg-sky-400/25 border border-sky-400/25 text-sky-300 text-xs font-mono align-middle transition">
+                00:09:13
+              </a>
+            </p>
+          </div>
+
+          <!-- Highlighted Bottom-Line Principle Box -->
+          <div class="rounded-2xl bg-gradient-to-r from-sky-500/15 via-blue-600/10 to-amber-500/15 border border-sky-400/30 p-5 sm:p-6">
+            <div class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">The Fundamental Rule</div>
+            <p class="text-slate-100 font-medium">
+              The fundamental goal is to own an asset that produces more value than the total cost of holding it.
+              <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs&t=571s" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center ml-1.5 px-2 py-0.5 rounded-md bg-slate-950/70 hover:bg-sky-400/25 border border-sky-400/30 text-sky-300 text-xs font-mono align-middle transition">
+                00:09:31
+              </a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Empty Search State -->
+    <div id="emptyState" class="hidden glass-card rounded-3xl p-10 text-center my-8">
+      <p class="text-slate-200 font-display font-bold text-xl mb-2">No matching sections found</p>
+      <p class="text-slate-400 text-sm mb-5">Try clearing your search term or switching back to all categories.</p>
+      <button type="button" id="emptyResetBtn" class="px-5 py-2.5 rounded-xl bg-sky-500 text-slate-950 font-semibold text-sm hover:bg-sky-400 transition">
+        Show All 9 Sections
+      </button>
+    </div>
+
+  </main>
+
+  <!-- Clean Editorial Footer -->
+  <footer class="border-t border-sky-400/15 bg-slate-950/80 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="text-center sm:text-left">
+        <div class="font-display font-bold text-slate-100 text-base mb-1">
+          How Real Estate ACTUALLY Makes Money
+        </div>
+        <div class="text-xs text-slate-400 flex flex-wrap items-center justify-center sm:justify-start gap-2">
+          <span class="px-2.5 py-0.5 rounded bg-sky-400/10 border border-sky-400/20 text-sky-300 font-medium">Business/Finance</span>
+          <span>&bull;</span>
+          <a href="https://www.youtube.com/watch?v=DVa5-bfSKRs" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-sky-300 underline transition">
+            Source: youtube.com/watch?v=DVa5-bfSKRs
+          </a>
+        </div>
+      </div>
+
+      <button type="button" id="backToTopBtn"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-sky-500/20 border border-sky-400/25 text-sky-300 text-xs font-semibold transition">
+        <span>Back to Top</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Interactive Logic -->
+  <script>
+    (function () {
+      // 1. Reading Progress Bar
+      const progressBar = document.getElementById('readingProgressBar');
+      function updateReadingProgress() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const progress = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        progressBar.style.width = progress + '%';
+      }
+      window.addEventListener('scroll', updateReadingProgress, { passive: true });
+      updateReadingProgress();
+
+      // 2. Typography Font-Size Toggle (Standard / Large Reading Mode)
+      const bodyEl = document.body;
+      const fontStandardBtn = document.getElementById('fontStandardBtn');
+      const fontLargeBtn = document.getElementById('fontLargeBtn');
+
+      function setReadingSize(mode) {
+        if (mode === 'large') {
+          bodyEl.classList.remove('reading-standard');
+          bodyEl.classList.add('reading-large');
+          fontLargeBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-400/20 text-sky-300 border border-sky-400/30 transition';
+          fontStandardBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-slate-200 transition';
+        } else {
+          bodyEl.classList.remove('reading-large');
+          bodyEl.classList.add('reading-standard');
+          fontStandardBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-400/20 text-sky-300 border border-sky-400/30 transition';
+          fontLargeBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-slate-200 transition';
+        }
+      }
+
+      fontStandardBtn.addEventListener('click', () => setReadingSize('standard'));
+      fontLargeBtn.addEventListener('click', () => setReadingSize('large'));
+
+      // 3. Category Filter & Instant Search
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const insightCards = document.querySelectorAll('.insight-card');
+      const searchInput = document.getElementById('searchInput');
+      const filterStatus = document.getElementById('filterStatus');
+      const filterStatusText = document.getElementById('filterStatusText');
+      const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+      const emptyState = document.getElementById('emptyState');
+      const emptyResetBtn = document.getElementById('emptyResetBtn');
+
+      let activeCategory = 'all';
+      let searchQuery = '';
+
+      function applyFilters() {
+        let visibleCount = 0;
+
+        insightCards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          const textContent = card.textContent.toLowerCase();
+          const matchesCategory = activeCategory === 'all' || category === activeCategory;
+          const matchesSearch = !searchQuery || textContent.includes(searchQuery);
+
+          if (matchesCategory && matchesSearch) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        // Toggle empty state
+        if (visibleCount === 0) {
+          emptyState.classList.remove('hidden');
+        } else {
+          emptyState.classList.add('hidden');
+        }
+
+        // Toggle filter status indicator
+        if (activeCategory !== 'all' || searchQuery.length > 0) {
+          filterStatus.classList.remove('hidden');
+          filterStatusText.textContent = `Showing ${visibleCount} of ${insightCards.length} insights`;
+        } else {
+          filterStatus.classList.add('hidden');
+        }
+
+        updateReadingProgress();
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.getAttribute('data-filter');
+
+          filterBtns.forEach((b) => {
+            b.className = 'filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition bg-slate-900/70 text-slate-300 hover:text-white border border-sky-400/15';
+          });
+          btn.className = 'filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-sky-500 text-slate-950 shadow-sm';
+
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim().toLowerCase();
+        applyFilters();
+      });
+
+      function resetAllFilters() {
+        activeCategory = 'all';
+        searchQuery = '';
+        searchInput.value = '';
+        filterBtns.forEach((b) => {
+          if (b.getAttribute('data-filter') === 'all') {
+            b.className = 'filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-sky-500 text-slate-950 shadow-sm';
+          } else {
+            b.className = 'filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition bg-slate-900/70 text-slate-300 hover:text-white border border-sky-400/15';
+          }
+        });
+        applyFilters();
+      }
+
+      resetFiltersBtn.addEventListener('click', resetAllFilters);
+      emptyResetBtn.addEventListener('click', resetAllFilters);
+
+      // 4. Interactive Leverage, Cash Flow & Depreciation Simulator
+      const simPrice = document.getElementById('simPrice');
+      const simDown = document.getElementById('simDown');
+      const simAppreciation = document.getElementById('simAppreciation');
+      const simCashflow = document.getElementById('simCashflow');
+
+      const simPriceVal = document.getElementById('simPriceVal');
+      const simDownVal = document.getElementById('simDownVal');
+      const simAppreciationVal = document.getElementById('simAppreciationVal');
+      const simCashflowVal = document.getElementById('simCashflowVal');
+
+      const outRoi = document.getElementById('outRoi');
+      const outLeverageRatio = document.getElementById('outLeverageRatio');
+      const outNote = document.getElementById('outNote');
+      const outEquity = document.getElementById('outEquity');
+      const outDepreciation = document.getElementById('outDepreciation');
+      const resetSimBtn = document.getElementById('resetSimBtn');
+
+      const fmtCurrency = (num) => {
+        const sign = num < 0 ? '-' : '';
+        return sign + '$' + Math.abs(Math.round(num)).toLocaleString('en-US');
+      };
+
+      function updateSimulator() {
+        const price = Number(simPrice.value);
+        const downPct = Number(simDown.value);
+        const appPct = Number(simAppreciation.value);
+        const annualCashflow = Number(simCashflow.value);
+
+        const initialEquity = price * (downPct / 100);
+        const valueChange = price * (appPct / 100);
+        const endingEquity = initialEquity + valueChange;
+        const totalDollarReturn = valueChange + annualCashflow;
+        const roiPct = initialEquity > 0 ? (totalDollarReturn / initialEquity) * 100 : 0;
+        const leverageRatio = (100 / downPct).toFixed(1);
+
+        // Assume 80% of purchase price is depreciable structure over 27.5 years
+        const annualDepreciation = (price * 0.8) / 27.5;
+
+        // Update Labels
+        simPriceVal.textContent = fmtCurrency(price);
+        simDownVal.textContent = `${downPct}% (${fmtCurrency(initialEquity)})`;
+
+        const appSign = appPct > 0 ? '+' : '';
+        simAppreciationVal.textContent = `${appSign}${appPct}% (${appPct > 0 ? '+' : ''}${fmtCurrency(valueChange)})`;
+        simAppreciationVal.className = `font-mono font-bold ${appPct >= 0 ? 'text-amber-300' : 'text-rose-400'}`;
+
+        const cfSign = annualCashflow > 0 ? '+' : '';
+        simCashflowVal.textContent = `${cfSign}${fmtCurrency(annualCashflow)} / yr`;
+        simCashflowVal.className = `font-mono font-bold ${annualCashflow >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+
+        // Update Outputs
+        const roiSign = roiPct > 0 ? '+' : '';
+        outRoi.textContent = `${roiSign}${roiPct.toFixed(1)}%`;
+        outRoi.className = `font-display font-extrabold text-2xl sm:text-3xl ${roiPct >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+        outLeverageRatio.textContent = `${leverageRatio}x Leverage`;
+
+        outEquity.textContent = fmtCurrency(endingEquity);
+        outEquity.className = `font-display font-bold text-lg sm:text-xl mt-1 ${endingEquity > 0 ? 'text-slate-100' : 'text-rose-400'}`;
+        outDepreciation.textContent = `${fmtCurrency(annualDepreciation)}/yr`;
+
+        if (endingEquity <= 0) {
+          outNote.textContent = `Warning: A ${Math.abs(appPct)}% price drop completely wiped out your ${downPct}% down payment equity.`;
+        } else if (appPct < 0) {
+          outNote.textContent = `With ${leverageRatio}x leverage, a ${Math.abs(appPct)}% value drop reduces your initial cash equity by ${Math.abs((valueChange / initialEquity) * 100).toFixed(1)}%.`;
+        } else {
+          outNote.textContent = `A ${appSign}${appPct}% property change translates to ${appSign}${((valueChange / initialEquity) * 100).toFixed(1)}% on your ${downPct}% cash down payment, plus net cash flow.`;
+        }
+      }
+
+      [simPrice, simDown, simAppreciation, simCashflow].forEach((el) => {
+        el.addEventListener('input', updateSimulator);
+      });
+
+      resetSimBtn.addEventListener('click', () => {
+        simPrice.value = 400000;
+        simDown.value = 20;
+        simAppreciation.value = 5;
+        simCashflow.value = 3600;
+        updateSimulator();
+      });
+
+      updateSimulator();
+
+      // 5. Smooth Back to Top
+      document.getElementById('backToTopBtn').addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    })();
+  </script>
+</body>
+</html>
